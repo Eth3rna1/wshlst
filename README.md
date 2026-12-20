@@ -17,3 +17,4 @@ The items are in no particular order, and the prices are approximate.
 | Push-Up Lamp | **$90–$150** | [Lumens](https://www.lumens.com/pushup-pro-rechargeable-led-table-lamp-by-zafferano-america-AIL2455396.html) |
 | Laptop Stand | **$90–$100** | [STXND](https://stxnd.com/products/laptop-stand-model-x) |
 | Alternative Laptop Stand | **$50** | [Temu](https://share.temu.com/W6h2LrStDgC) |
+| Womier Shine-Through Keycaps | **$20** | [Amazon](https://a.co/d/09hLTqdo) |
